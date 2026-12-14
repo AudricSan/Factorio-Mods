@@ -39,7 +39,7 @@ Le script `build-mod.ps1` produit les archives installables dans `dist/` (`.\bui
 Les contributions sont les bienvenues ! Si vous souhaitez signaler un problème ou proposer une amélioration, veuillez ouvrir une issue ou soumettre une pull request sur [GitHub](https://github.com/AudricSan/Factorio-Mods).
 
 ## Licence
-Les licences sont indiquées dans les dossiers de chaque mod, notamment [Electrified Railways](ElectrifiedRailways/LICENSE) et [No Crafting Time](NoCraftingTime/LICENSE).
+Les licences sont indiquées dans les dossiers de chaque mod, notamment [Electrified Railways](ElectrifiedRailways/LICENSE), [Circuit Logistics Infinity](CircuitLogisticsInfinity/LICENSE) et [No Crafting Time](NoCraftingTime/LICENSE).
 
 ## Dossiers
 - `ElectrifiedRailways/`, `CircuitLogisticsInfinity/`, `NoCraftingTime/` : les mods
