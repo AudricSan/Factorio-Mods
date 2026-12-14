@@ -1,0 +1,15 @@
+PROBE tick1 ok; qualities: {"normal", "uncommon", "rare", "epic", "legendary", "quality-unknown"}
+PROBE wired true override_logistic_mode= nil logistic_mode proto= none
+PROBE cb LuaLogisticContainerControlBehavior 5 read_contents= true
+PROBE t3 signals(no filter, empty) nil:iron-plate:nil=500,nil:copper-plate:nil=200
+PROBE t10 chest iron= 300 signals nil:iron-plate:nil=800,nil:copper-plate:nil=200
+PROBE set read_contents=false ok= true nil now= false
+PROBE t20 signals after read_contents=false nil:iron-plate:nil=500,nil:copper-plate:nil=200
+PROBE filters read back {{count = 300, index = 1, mode = "at-least", name = "iron-plate", quality = "normal"}}
+PROBE t30 at-least 100 after 300 -> iron= 300
+PROBE t40 exactly 100 -> iron= 100
+PROBE set passive provider ok= true nil now= 4
+PROBE quality filter ok= true nil
+PROBE t50 filters {{count = 50, index = 1, mode = "at-least", name = "iron-plate", quality = "uncommon"}, {count = 20, index = 2, mode = "at-least", name = "iron-plate", quality = "normal"}} uncommon= 50
+PROBE inv slots 48
+PROBE END

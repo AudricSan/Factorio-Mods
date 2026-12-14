@@ -1,0 +1,13 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2026-12-14
+
+  Features:
+    - First version: infinity chests follow the item signals of their circuit network (mode Circuit). The signal value becomes the stock target; the mod only writes infinity filters and never inserts items.
+    - Per-chest mode (Auto, Circuit, Logistics, Disabled) in the chest window. Logistics mode is not available yet and behaves like Disabled.
+    - Runtime-global settings: wires read, update interval, maximum filters, quality handling, negative signals, filter mode.
+    - Command /cli-rescan resynchronises every infinity chest on all surfaces.
+    - The mode is kept in blueprints (tag cli_mode), by copy/paste of settings and by cloning.
+  Changes:
+    - A driven chest stops publishing its contents on the circuit (read_contents off), which avoids the feedback loop; the original value is restored when the chest is released.
+    - Targets above the chest capacity (48 slots) are clamped, with a warning in the chest window.

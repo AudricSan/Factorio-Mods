@@ -1,0 +1,12 @@
+{
+  "name": "circuit-logistics-infinity",
+  "version": "0.1.0",
+  "title": "Circuit Logistics Infinity",
+  "author": "AudricSan",
+  "description": "Drives infinity chests from circuit signals: the signal value becomes the stock target.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.7",
+    "? blueprint-sandboxes"
+  ]
+}

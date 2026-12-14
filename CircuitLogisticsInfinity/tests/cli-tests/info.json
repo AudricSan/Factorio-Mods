@@ -1,0 +1,9 @@
+{
+  "name": "cli-tests",
+  "version": "0.0.1",
+  "title": "CLI automated tests",
+  "author": "AudricSan",
+  "description": "Test bench for circuit-logistics-infinity. Not for normal play.",
+  "factorio_version": "2.1",
+  "dependencies": ["base", "circuit-logistics-infinity"]
+}

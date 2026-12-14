@@ -1,0 +1,21 @@
+-- All settings are runtime-global: they apply to every chest of the save.
+data:extend({
+  {type = "bool-setting", name = "cli-enabled", setting_type = "runtime-global",
+   default_value = true, order = "a"},
+  {type = "bool-setting", name = "cli-circuit-enabled", setting_type = "runtime-global",
+   default_value = true, order = "b"},
+  {type = "bool-setting", name = "cli-logistics-enabled", setting_type = "runtime-global",
+   default_value = true, order = "c"},
+  {type = "string-setting", name = "cli-wires", setting_type = "runtime-global",
+   default_value = "red-green", allowed_values = {"red-green", "red", "green"}, order = "d"},
+  {type = "int-setting", name = "cli-update-interval", setting_type = "runtime-global",
+   default_value = 30, minimum_value = 1, maximum_value = 600, order = "e"},
+  {type = "int-setting", name = "cli-max-filters", setting_type = "runtime-global",
+   default_value = 100, minimum_value = 1, maximum_value = 1000, order = "f"},
+  {type = "string-setting", name = "cli-quality", setting_type = "runtime-global",
+   default_value = "separate", allowed_values = {"separate", "normal-only"}, order = "g"},
+  {type = "string-setting", name = "cli-negative", setting_type = "runtime-global",
+   default_value = "ignore", allowed_values = {"ignore", "purge"}, order = "h"},
+  {type = "string-setting", name = "cli-filter-mode", setting_type = "runtime-global",
+   default_value = "exactly", allowed_values = {"exactly", "at-least"}, order = "i"},
+})
