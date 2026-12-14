@@ -30,8 +30,10 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
-$excludedNames = @('.git', '.github', '.vscode', '.idea', 'dist', 'node_modules')
-$excludedFiles = @('*.zip', '*.bak', '*.tmp', 'Thumbs.db', '.DS_Store', '.gitignore', '.gitattributes')
+$excludedNames = @('.git', '.github', '.vscode', '.idea', 'dist', 'node_modules', 'tests')
+# The mod portal rejects archives that contain executable files (exe, bat, ps1, sh, py).
+$excludedFiles = @('*.zip', '*.bak', '*.tmp', 'Thumbs.db', '.DS_Store', '.gitignore', '.gitattributes',
+                   '*.exe', '*.bat', '*.cmd', '*.ps1', '*.sh', '*.py')
 
 # Parcourt $Root sur 2 niveaux. Retourne un objet par dossier, IsMod = présence d'un info.json valide.
 function Get-Projects {
