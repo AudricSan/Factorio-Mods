@@ -79,4 +79,4 @@ Commande : `/cli-rescan` resynchronise tous les coffres infinis de toutes les su
 
 ## Licence
 
-À définir.
+GPL-3.0, voir [LICENSE](LICENSE).
